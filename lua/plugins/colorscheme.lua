@@ -20,23 +20,23 @@
 --   end,
 -- }
 
+-- return {
+--     { "rose-pine/neovim" },
+--     {
+--         "LazyVim/LazyVim",
+--         opts = {
+--             colorscheme = "rose-pine",
+--         },
+--     },
+-- }
+
+-- Add Ever-Forest
 return {
-    { "rose-pine/neovim" },
+    { "neanias/everforest" },
     {
         "LazyVim/LazyVim",
         opts = {
-            colorscheme = "rose-pine",
+            colorscheme = "everforest",
         },
     },
 }
-
--- Add Ever-Forest
--- return {
---   { "neanias/everforest" },
---   {
---     "LazyVim/LazyVim",
---     opts = {
---       colorscheme = "everforest",
---     },
---   },
---}
