@@ -5,7 +5,7 @@ return {
     ---@type snacks.Config
     opts = {
         -- module configuration here
-        { "folke/snacks.nvim", opts = { dashboard = { enabled = true } } },
+        opts = { dashboard = { enabled = false } },
         indent = { enabled = true },
     },
 }
