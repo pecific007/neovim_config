@@ -1,3 +1,7 @@
+-- To have the default theme -- tokyonight
+-- return {
+-- }
+
 -- Add gruvbox
 -- return {
 --     { "ellisonleao/gruvbox.nvim" },
@@ -20,6 +24,15 @@
 --   end,
 -- }
 
+return {
+    { "rose-pine/neovim" },
+    {
+        "LazyVim/LazyVim",
+        opts = {
+            colorscheme = "rose-pine-moon",
+        },
+    },
+}
 -- return {
 --     { "rose-pine/neovim" },
 --     {
@@ -31,12 +44,12 @@
 -- }
 
 -- Add Ever-Forest
-return {
-    { "neanias/everforest" },
-    {
-        "LazyVim/LazyVim",
-        opts = {
-            colorscheme = "everforest",
-        },
-    },
-}
+-- return {
+--     { "neanias/everforest" },
+--     {
+--         "LazyVim/LazyVim",
+--         opts = {
+--             colorscheme = "everforest",
+--         },
+--     },
+-- }
