@@ -1,6 +1,5 @@
 -- To have the default theme -- tokyonight
--- return {
--- }
+-- return {}
 
 -- Add gruvbox
 -- return {

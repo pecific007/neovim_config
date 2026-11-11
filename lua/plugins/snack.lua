@@ -5,7 +5,8 @@ return {
     ---@type snacks.Config
     opts = {
         -- module configuration here
-        opts = { dashboard = { enabled = false } },
+        explorer = { enabled = false },
+        dashboard = { enabled = false },
         indent = { enabled = true },
     },
 }

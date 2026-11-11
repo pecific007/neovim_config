@@ -2,6 +2,13 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
         servers = {
+            rust_analyzer = {
+                settings = {
+                    ["rust-analyzer"] = {
+                        linkedProjects = vim.fn.glob("/home/prashant/Projects/tip-project/.planning/*.rs", false, true),
+                    },
+                },
+            },
             clangd = {
                 on_attach = function(client, bufnr)
                     client.server_capabilities.documentFormattingProvider = false

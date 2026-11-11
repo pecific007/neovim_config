@@ -2,18 +2,10 @@ return {
     "nvimdev/dashboard-nvim",
     lazy = false,
     opts = function()
-        local logo = [[
-                             ,,      ,...,,                              
-`7MM"""Mq.                   db    .d' ""db           ,pP""Yq.           
-  MM   `MM.                        dM`               6W'    `Wb          
-  MM   ,M9 .gP"Ya   ,p6"bo `7MM   mMMmm`7MM  ,p6"bo  8M      M8 M******A'
-  MMmmdM9 ,M'   Yb 6M'  OO   MM    MM    MM 6M'  OO  6W  00  Wb Y     A' 
-  MM      8M"""""" 8M        MM    MM    MM 8M       8M      M8      A'  
-  MM      YM.    , YM.    ,  MM    MM    MM YM.    , YA.    ,A9     A'   
-.JMML.     `Mbmmd'  YMbmd' .JMML..JMML..JMML.YMbmd'   `Ybmmd9'     A'    
-                                                                  A'     
-                                                                 A'      
-    ]]
+        local logo = [[ ____  ____   __   ____  _  _   __   __ _  ____ 
+(  _ \(  _ \ / _\ / ___)/ )( \ / _\ (  ( \(_  _)
+ ) __/ )   //    \\___ \) __ (/    \/    /  )(  
+(__)  (__\_)\_/\_/(____/\_)(_/\_/\_/\_)__) (__) ]]
 
         logo = string.rep("\n", 8) .. logo .. "\n\n"
 
